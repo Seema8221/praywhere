@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "empty",
+    "slug": "praywhere",
+    "privacy": "public",
+    "sdkVersion": "33.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Images/app_icon.png",
+    "facebookScheme":"fb2359379337509489",
+    "splash": {
+      "image": "./assets/Images/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor":"#39383D"
+      
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+      "android": {
+          "package": "com.praywhere.app",
+          "googleServicesFile":"./google-services.json"
+      }
+  }
+}

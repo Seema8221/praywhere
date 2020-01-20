@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "471681773775",
+    "firebase_url": "https://praywhere-dde12.firebaseio.com",
+    "project_id": "praywhere-dde12",
+    "storage_bucket": "praywhere-dde12.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471681773775:android:1d0b7a61e4f7a0b3",
+        "android_client_info": {
+          "package_name": "com.praywhere.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "471681773775-6vpvihkajis6rae7v7bblp9hd46imtcd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK-s_umhUIZ9zV4vvvYtsmAA3gukxZF8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "471681773775-6vpvihkajis6rae7v7bblp9hd46imtcd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
