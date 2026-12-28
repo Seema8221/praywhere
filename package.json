@@ -17,7 +17,7 @@
     "expo-google-app-auth": "^7.0.0",
     "expo-image-picker": "^5.0.2",
     "expo-sensors": "^5.0.1",
-    "firebase": "^6.4.0",
+    "firebase": "^13.5.1",
     "moment": "^2.24.0",
     "prop-types": "^15.7.2",
     "react": "16.8.3",
